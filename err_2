@@ -1,0 +1,238 @@
+++ date +%s
++ date_s_start=1797624537
+++ date
++ date_start='Fri Dec 18 20:08:57 UTC 2026'
++ echo -n 1797624537,
++ echo 'Compile started: Fri Dec 18 20:08:57 UTC 2026'
++ /scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/tests/compile.sh ursa '-DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON' atm_mpas_dyn32_oneapi oneapi
++ SECONDS=0
+++ realpath /scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/tests/compile.sh
++ SCRIPT_REALPATH=/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/tests/compile.sh
+++ dirname /scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/tests/compile.sh
++ MYDIR=/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/tests
++ readonly MYDIR
++ readonly ARGC=4
++ ARGC=4
++ [[ 4 -lt 2 ]]
++ MACHINE_ID=ursa
++ MAKE_OPT='-DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON'
++ COMPILE_ID=atm_mpas_dyn32_oneapi
++ RT_COMPILER=oneapi
++ clean_before=YES
++ clean_after=YES
++ BUILD_NAME=fv3_atm_mpas_dyn32_oneapi
++ PATHTR=/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi
+++ pwd
++ BUILD_DIR=/scratch4/NAGAPE/epic/Cameron.Book/stmp/RT_RUNDIRS/Cameron.Book/FV3_RT/rt_2518657/compile_atm_mpas_dyn32_oneapi/build_fv3_atm_mpas_dyn32_oneapi
++ [[ ursa == derecho ]]
++ BUILD_JOBS=8
++ set +x
++ echo 'Compiling -DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON into fv3_atm_mpas_dyn32_oneapi.exe on ursa'
++ CMAKE_FLAGS='-DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON'
++ CMAKE_FLAGS+=' -DMPI=ON'
++ [[ -DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON == *-DDEBUG=ON* ]]
++ CMAKE_FLAGS+=' -DCMAKE_BUILD_TYPE=Release'
++ [[ ursa == wcoss2 ]]
++ set +ex
+++ set -e
+++ trim '-DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON -DMPI=ON -DCMAKE_BUILD_TYPE=Release'
+++ local 'var=-DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON -DMPI=ON -DCMAKE_BUILD_TYPE=Release'
+++ var='-DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON -DMPI=ON -DCMAKE_BUILD_TYPE=Release'
+++ var='-DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON -DMPI=ON -DCMAKE_BUILD_TYPE=Release'
+++ echo -n '-DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON -DMPI=ON -DCMAKE_BUILD_TYPE=Release'
++ CMAKE_FLAGS='-DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON -DMPI=ON -DCMAKE_BUILD_TYPE=Release'
++ echo 'CMAKE_FLAGS = -DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON -DMPI=ON -DCMAKE_BUILD_TYPE=Release'
++ [[ YES = YES ]]
++ rm -rf /scratch4/NAGAPE/epic/Cameron.Book/stmp/RT_RUNDIRS/Cameron.Book/FV3_RT/rt_2518657/compile_atm_mpas_dyn32_oneapi/build_fv3_atm_mpas_dyn32_oneapi
++ export BUILD_VERBOSE=1
++ BUILD_VERBOSE=1
++ export BUILD_DIR
++ export BUILD_JOBS
++ export CMAKE_FLAGS
++ bash -x /scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/build.sh
++ '[' -z '' ']'
++ case "$-" in
++ __lmod_vx=x
++ '[' -n x ']'
++ set +x
+Shell debugging temporarily silenced: export LMOD_SH_DBG_ON=1 for this output (/apps/lmod/lmod/init/bash)
+Shell debugging restarted
++ unset __lmod_vx
++ set -eu
+++ realpath /scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/build.sh
++ SCRIPT_REALPATH=/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/build.sh
+++ dirname /scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/build.sh
++ UFS_MODEL_DIR=/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi
++ readonly UFS_MODEL_DIR
++ echo 'UFS MODEL DIR: /scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi'
++ export CC=mpiicx
++ CC=mpiicx
++ export CXX=mpiicpx
++ CXX=mpiicpx
++ export FC=mpiifx
++ FC=mpiifx
++ BUILD_DIR=/scratch4/NAGAPE/epic/Cameron.Book/stmp/RT_RUNDIRS/Cameron.Book/FV3_RT/rt_2518657/compile_atm_mpas_dyn32_oneapi/build_fv3_atm_mpas_dyn32_oneapi
++ mkdir -p /scratch4/NAGAPE/epic/Cameron.Book/stmp/RT_RUNDIRS/Cameron.Book/FV3_RT/rt_2518657/compile_atm_mpas_dyn32_oneapi/build_fv3_atm_mpas_dyn32_oneapi
++ cd /scratch4/NAGAPE/epic/Cameron.Book/stmp/RT_RUNDIRS/Cameron.Book/FV3_RT/rt_2518657/compile_atm_mpas_dyn32_oneapi/build_fv3_atm_mpas_dyn32_oneapi
++ ARR_CMAKE_FLAGS=()
++ for i in ${CMAKE_FLAGS}
++ ARR_CMAKE_FLAGS+=("${i}")
++ for i in ${CMAKE_FLAGS}
++ ARR_CMAKE_FLAGS+=("${i}")
++ for i in ${CMAKE_FLAGS}
++ ARR_CMAKE_FLAGS+=("${i}")
++ for i in ${CMAKE_FLAGS}
++ ARR_CMAKE_FLAGS+=("${i}")
++ for i in ${CMAKE_FLAGS}
++ ARR_CMAKE_FLAGS+=("${i}")
++ cmake /scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi -DAPP=ATMMPAS -DCCPP_SUITES=MPAS_RRFSv2_alpha,MPAS_GFSv17 -D32BIT=ON -DMPI=ON -DCMAKE_BUILD_TYPE=Release
+
+Configuring UFS app in Atmosphere with MPAS dycore
+
+FMS .............. ON
+FV3 .............. OFF
+MPAS ............. ON
+AQM .............. OFF
+GOCART ........... OFF
+MOM6 ............. OFF
+CICE6 ............ OFF
+LM4 .............. OFF
+WW3 .............. OFF
+STOCH_PHYS ....... ON
+CDEPS ............ OFF
+CMEPS ............ OFF
+NOAHMP ........... OFF
+CATCHEM .......... OFF
+FIRE_BEHAVIOR .... OFF
+WARN_AS_ERROR .... OFF
+
+Setting configuration for ursa.oneapi
+
+32BIT ............ ON
+CCPP_32BIT ....... OFF
+SAMFCNV_32BIT .... OFF
+RRTMGP_32BIT ..... OFF
+AVX2 ............. OFF
+SIMDMULTIARCH .... OFF
+DEBUG ............ OFF
+INLINE_POST ...... ON
+MULTI_GASES ...... OFF
+MOVING_NEST ...... OFF
+REGIONAL_MOM6..... OFF
+OPENMP ........... ON
+PARALLEL_NETCDF .. ON
+JEDI_DRIVER ...... OFF
+CMEPS_AOFLUX ..... OFF
+CDEPS_INLINE ..... OFF
+HYDRO ............ OFF
+UFS_TRACING ...... OFF
+DATM ............. OFF
+WAVICE ............OFF
+
+Found Python: /contrib/spack-stack/spack-stack-2.1.1/envs/ue-oneapi-2025.3.1/install/none/none/python-venv-1.0-4zzat5x/bin/python3.11
+INFO/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/ccpp/data/CCPP_typedefs.meta;/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/ccpp/data/GFS_typedefs.meta;/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/ccpp/CCPP_driver.meta;/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/ccpp/data/CCPP_data.meta;physics/physics/hooks/physcons.meta --> /scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/ccpp/data/CCPP_typedefs.F90;/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/ccpp/data/GFS_typedefs.F90;/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/ccpp/CCPP_driver.F90;/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/ccpp/data/CCPP_data.F90;/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/ccpp/physics/physics/hooks/physcons.F90
+CPP_EXTRA_FLAGS: -DCORE_ATMOSPHERE;-DMPAS_NAMELIST_SUFFIX=atmosphere;-DMPAS_EXE_NAME=mpas_atmosphere;-DMPAS_GIT_VERSION=MPAS-v8.4.2-1.19;-DMPAS_BUILD_TARGET=IntelLLVM
++ OMP_NUM_THREADS=1
++ make -j 8 VERBOSE=1
+/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/mpas/MPAS-Model/src/external/ezxml/ezxml.c:371:26: warning: unsequenced modification and access to 's' [-Wunsequenced]
+  371 |             while (*(n = ++s + strspn(s, EZXML_WS)) && *n != '>') {
+      |                          ^            ~
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+1 warning generated.
+icx: warning: argument unused during compilation: '-qno-opt-dynamic-align' [-Wunused-command-line-argument]
+icx: warning: argument unused during compilation: '-qoverride-limits' [-Wunused-command-line-argument]
+icx: warning: argument unused during compilation: '-ftz' [-Wunused-command-line-argument]
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+icx: warning: argument unused during compilation: '-qno-opt-dynamic-align' [-Wunused-command-line-argument]
+icx: warning: argument unused during compilation: '-qoverride-limits' [-Wunused-command-line-argument]
+icx: warning: argument unused during compilation: '-ftz' [-Wunused-command-line-argument]
+fpp: warning: keyword redefined: USE_PIO2
+/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/mpas/MPAS-Model/src/tools/registry/gen_inc.c:2424:79: warning: expression result unused [-Wunused-value]
+ 2424 |                 for(childStream1 = ezxml_child(streamsBlock->next, "stream"); childStream1; childStream1){
+      |                                                                                             ^~~~~~~~~~~~
+/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/mpas/MPAS-Model/src/tools/registry/gen_inc.c:2465:67: warning: expression result unused [-Wunused-value]
+ 2465 |                                         for(old_child = ezxml_child(childStream2, "var"); old_child; old_child){
+      |                                                                                                      ^~~~~~~~~
+/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/mpas/MPAS-Model/src/tools/registry/gen_inc.c:2476:73: warning: expression result unused [-Wunused-value]
+ 2476 |                                         for(old_child = ezxml_child(childStream2, "var_array"); old_child; old_child){
+      |                                                                                                            ^~~~~~~~~
+/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/mpas/MPAS-Model/src/tools/registry/gen_inc.c:2487:74: warning: expression result unused [-Wunused-value]
+ 2487 |                                         for(old_child = ezxml_child(childStream2, "var_struct"); old_child; old_child){
+      |                                                                                                             ^~~~~~~~~
+/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/mpas/MPAS-Model/src/tools/registry/gen_inc.c:2498:70: warning: expression result unused [-Wunused-value]
+ 2498 |                                         for(old_child = ezxml_child(childStream2, "stream"); old_child; old_child){
+      |                                                                                                         ^~~~~~~~~
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+5 warnings generated.
+icx: warning: argument unused during compilation: '-qno-opt-dynamic-align' [-Wunused-command-line-argument]
+icx: warning: argument unused during compilation: '-qoverride-limits' [-Wunused-command-line-argument]
+icx: warning: argument unused during compilation: '-ftz' [-Wunused-command-line-argument]
+/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/mpas/MPAS-Model/src/core_atmosphere/Registry.xml:4899:26: warning: missing terminating ' character [-Winvalid-pp-token]
+ 4899 |         <!-- ... ALTHOUGH WE DON'T USE MPAS PHYS. THESE INPUTS ARE CREATED OFFLINE USING CORE_INIT_ATMOSPHERE   -->
+      |                                 ^
+1 warning generated.
+
+This executable is built with target processor feature specified, it can only be run on Intel(R) processors.
+
+make[2]: *** [UFSATM/mpas/MPAS-Model/src/core_atmosphere/CMakeFiles/gen_atmosphere.dir/build.make:83: UFSATM/mpas/MPAS-Model/src/core_atmosphere/block_dimension_routines.inc] Error 1
+make[1]: *** [CMakeFiles/Makefile2:838: UFSATM/mpas/MPAS-Model/src/core_atmosphere/CMakeFiles/gen_atmosphere.dir/all] Error 2
+make[1]: *** Waiting for unfinished jobs....
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+fpp: warning: keyword redefined: USE_PIO2
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+fpp: warning: keyword redefined: USE_PIO2
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+fpp: warning: keyword redefined: USE_PIO2
+/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/mpas/MPAS-Model/src/framework/mpas_halo.F(652): warning #8100: The actual argument is an array section or assumed-shape array, corresponding dummy argument that has either the VOLATILE or ASYNCHRONOUS attribute shall be an assumed-shape array.   [RECVBUF]
+                call MPI_Irecv(group % recvBuf(bufstart:bufend), group % groupRecvCounts(i), MPI_REALKIND, &
+---------------------------------------^
+/scratch4/NAGAPE/epic/Cameron.Book/mpas_oneapi/UFSATM/mpas/MPAS-Model/src/framework/mpas_halo.F(786): warning #8100: The actual argument is an array section or assumed-shape array, corresponding dummy argument that has either the VOLATILE or ASYNCHRONOUS attribute shall be an assumed-shape array.   [SENDBUF]
+                call MPI_Isend(group % sendBuf(bufstart:bufend), group % groupSendCounts(i), MPI_REALKIND, &
+---------------------------------------^
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+fpp: warning: keyword redefined: USE_PIO2
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+fpp: warning: keyword redefined: USE_PIO2
+ifx: command line warning #10121: overriding '-fiopenmp' with '-qno-openmp'
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+fpp: warning: keyword redefined: USE_PIO2
+make: *** [Makefile:136: all] Error 2
