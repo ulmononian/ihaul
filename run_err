@@ -1,0 +1,1159 @@
+++ date +%s
++ date_s_start=1797876252
++ echo -n 1797876252,
++ set +x
+++ date
++ date_start='Mon Dec 21 18:04:14 UTC 2026'
++ echo 'Model started: Mon Dec 21 18:04:14 UTC 2026'
++ export MPI_TYPE_DEPTH=20
++ MPI_TYPE_DEPTH=20
++ export OMP_STACKSIZE=512M
++ OMP_STACKSIZE=512M
++ export OMP_NUM_THREADS=1
++ OMP_NUM_THREADS=1
++ export ESMF_RUNTIME_COMPLIANCECHECK=OFF:depth=4
++ ESMF_RUNTIME_COMPLIANCECHECK=OFF:depth=4
++ export ESMF_RUNTIME_PROFILE=ON
++ ESMF_RUNTIME_PROFILE=ON
++ export ESMF_RUNTIME_PROFILE_OUTPUT=SUMMARY
++ ESMF_RUNTIME_PROFILE_OUTPUT=SUMMARY
++ export PSM_RANKS_PER_CONTEXT=4
++ PSM_RANKS_PER_CONTEXT=4
++ export PSM_SHAREDCONTEXTS=1
++ PSM_SHAREDCONTEXTS=1
++ sync
++ sleep 1
++ '[' NO = WHEN_RUNNING ']'
++ srun --label --distribution=block:block -n 12 ./fv3.exe
+ 0: ================================================================================
+ 0: v2021 UFS PHYSICS                                               
+ 0:  &GFS_PHYSICS_NML
+ 0:  FHZERO  =   6.00000000000000     ,
+ 0:  FHZERO_ARRAY    = 2*0.000000000000000E+000  ,
+ 0:  FHZERO_FHOUR    = 2*0.000000000000000E+000  ,
+ 0:  LDIAG3D = F,
+ 0:  QDIAG3D = F,
+ 0:  LSSAV   = F,
+ 0:  NAUX2D  =           0,
+ 0:  DTEND_SELECT    = *                                                                                                                 
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                ,
+ 0:  NAUX3D  =           0,
+ 0:  AUX2D_TIME_AVG  = 20*F,
+ 0:  AUX3D_TIME_AVG  = 20*F,
+ 0:  FHCYC   =  0.000000000000000E+000,
+ 0:  THERMODYN_ID    =           1,
+ 0:  SFCPRESS_ID     =           1,
+ 0:  TEND_OPT_SWRAD  =           4,
+ 0:  TEND_OPT_LWRAD  =           4,
+ 0:  TEND_OPT_RAD_SCALER     =           2,
+ 0:  TEND_OPT_SURFACE        =           2,
+ 0:  TEND_OPT_PBL    =           2,
+ 0:  TEND_OPT_GWD    =           2,
+ 0:  TEND_OPT_PHOTOCHEM      =           2,
+ 0:  TEND_OPT_DEEP_CONV      =           1,
+ 0:  TEND_OPT_SHAL_CONV      =           1,
+ 0:  TEND_OPT_MP     =           2,
+ 0:  TEND_OPT_STOCH  =           1,
+ 0:  CPLFLX  = F,
+ 0:  CPLICE  = F,
+ 0:  CPLOCN2ATM      = T,
+ 0:  CPLWAV  = F,
+ 0:  CPLWAV2ATM      = F,
+ 0:  CPLAQM  = F,
+ 0:  CPLCHM  = F,
+ 0:  CPLCAT  = F,
+ 0:  CPLLND  = F,
+ 0:  CPLLM4  = F,
+ 0:  CPLLND2ATM      = F,
+ 0:  CPL_FIRE        = F,
+ 0:  RRFS_SD = F,
+ 0:  USE_CICE_ALB    = F,
+ 0:  LSIDEA  = F,
+ 0:  USE_MED_FLUX    = F,
+ 0:  USE_CDEPS_INLINE        = F,
+ 0:  FHSWR   =   3600.00000000000     ,
+ 0:  FHLWR   =   3600.00000000000     ,
+ 0:  LEVR    =         -99,
+ 0:  NFXR    =          45,
+ 0:  IAERCLM = F,
+ 0:  IFLIP   =           1,
+ 0:  ISOL    =           2,
+ 0:  ICO2    =           2,
+ 0:  IALB    =           1,
+ 0:  ISOT    =           1,
+ 0:  IEMS    =           1,
+ 0:  IAER    =        1011,
+ 0:  ICLIQ_SW        =           2,
+ 0:  IOVR    =           3,
+ 0:  ICTM    =           1,
+ 0:  ISUBC_SW        =           2,
+ 0:  ISUBC_LW        =           2,
+ 0:  LCRICK  = F,
+ 0:  LCNORM  = F,
+ 0:  LWHTR   = T,
+ 0:  SWHTR   = T,
+ 0:  NHFRAD  =           0,
+ 0:  IDCOR   =           1,
+ 0:  DCORR_CON       =   2.50000000000000     ,
+ 0:  XR_CON  =  -999.000000000000     ,
+ 0:  XR_EXP  =  -999.000000000000     ,
+ 0:  DO_RRTMGP       = F,
+ 0:  ACTIVE_GASES    = h2o_co2_o3_n2o_ch4_o2                                                                                             
+ 0:                ,
+ 0:  NGASES  =           6,
+ 0:  RRTMGP_ROOT     =                                                                                                                   
+ 0:                ,
+ 0:  LW_FILE_GAS     = rrtmgp-data-lw-g128-210809.nc                                                                                     
+ 0:                ,
+ 0:  LW_FILE_CLOUDS  = rrtmgp-cloud-optics-coeffs-lw.nc                                                                                  
+ 0:                ,
+ 0:  RRTMGP_NBANDSLW =          16,
+ 0:  RRTMGP_NGPTSLW  =         128,
+ 0:  SW_FILE_GAS     = rrtmgp-data-sw-g112-210809.nc                                                                                     
+ 0:                ,
+ 0:  SW_FILE_CLOUDS  = rrtmgp-cloud-optics-coeffs-sw.nc                                                                                  
+ 0:                ,
+ 0:  RRTMGP_NBANDSSW =          14,
+ 0:  RRTMGP_NGPTSSW  =         112,
+ 0:  RRTMGP_NRGHICE  =           3,
+ 0:  RRTMGP_NGAUSS_ANG       =           1,
+ 0:  DO_GPSW_GLW     = F,
+ 0:  USE_LW_JACOBIAN = F,
+ 0:  DOGP_LWSCAT     = T,
+ 0:  DAMP_LW_FLUXADJ = F,
+ 0:  LFNC_K  =  -999.000000000000     ,
+ 0:  LFNC_P0 =  -999.000000000000     ,
+ 0:  IOVR_CONVCLD    =           1,
+ 0:  DOGP_SGS_CNV    = F,
+ 0:  DOGP_SGS_MYNN   = F,
+ 0:  RRTMGP_LW_PHYS_BLKSZ    =          16,
+ 0:  RRTMGP_SW_PHYS_BLKSZ    =           1,
+ 0:  ICCN    =           0,
+ 0:  MRAEROSOL       = F,
+ 0:  IMP_PHYSICS     =          88,
+ 0:  PSAUTCO =  8.000000000000000E-004,  5.000000000000000E-004,
+ 0:  PRAUTCO = 2*1.500000000000000E-004  ,
+ 0:  EVPCO   =  2.000000000000000E-005,
+ 0:  WMINCO  = 2*1.000000000000000E-005  ,
+ 0:  FPRCP   =           2,
+ 0:  PDFFLAG =           4,
+ 0:  MG_DCS  =   200.000000000000     ,
+ 0:  MG_QCVAR        =   1.00000000000000     ,
+ 0:  MG_TS_AUTO_ICE  = 2*180.000000000000        ,
+ 0:  MG_RHMINI       =   1.01000000000000     ,
+ 0:  EFFR_IN = T,
+ 0:  TF      =   258.160000000000     ,
+ 0:  TCR     =   273.160000000000     ,
+ 0:  MICROP_UNIFORM  = T,
+ 0:  DO_CLDICE       = T,
+ 0:  HETFRZ_CLASSNUC = F,
+ 0:  MG_DO_GRAUPEL   = T,
+ 0:  MG_DO_HAIL      = F,
+ 0:  MG_NCCONS       = F,
+ 0:  MG_NICONS       = F,
+ 0:  MG_NGCONS       = F,
+ 0:  MG_NCNST        =   100000000.000000     ,
+ 0:  MG_NINST        =   150000.000000000     ,
+ 0:  MG_NGNST        =   100000.000000000     ,
+ 0:  SED_SUPERSAT    = T,
+ 0:  DO_SB_PHYSICS   = T,
+ 0:  MG_ALF  =   1.00000000000000     ,
+ 0:  MG_QCMIN        = 2*1.000000000000000E-009  ,
+ 0:  MG_DO_ICE_GMAO  = F,
+ 0:  MG_DO_LIQ_LIU   = T,
+ 0:  LTAEROSOL       = F,
+ 0:  LTHAILAWARE     = F,
+ 0:  LRADAR  = F,
+ 0:  NSFULLRADAR_DIAG        =  -999.000000000000     ,
+ 0:  LREFRES = F,
+ 0:  TTENDLIM        =  -999.000000000000     ,
+ 0:  EXT_DIAG_THOMPSON       = F,
+ 0:  NT_C_L  =   150000000.000000     ,
+ 0:  NT_C_O  =   50000000.0000000     ,
+ 0:  AV_I    =  -999.000000000000     ,
+ 0:  XNC_MAX =   1000000.00000000     ,
+ 0:  SSATI_MIN       =  0.150000000000000     ,
+ 0:  NT_I_MAX        =   4999000.00000000     ,
+ 0:  RR_MIN  =   1000.00000000000     ,
+ 0:  FS_FAC_RAIN     =   1.00000000000000     ,
+ 0:  FS_FAC_SNOW     =   1.00000000000000     ,
+ 0:  DT_INNER        =  -999.000000000000     ,
+ 0:  LGFDLMPRAD      = T,
+ 0:  SEDI_SEMI       = F,
+ 0:  DECFL   =           8,
+ 0:  NSSL_CCCN       =   600000000.000000     ,
+ 0:  NSSL_ALPHAH     =  0.000000000000000E+000,
+ 0:  NSSL_ALPHAHL    =   1.00000000000000     ,
+ 0:  NSSL_ALPHAR     =  0.000000000000000E+000,
+ 0:  NSSL_EHW0       =  0.900000000000000     ,
+ 0:  NSSL_EHLW0      =  0.900000000000000     ,
+ 0:  NSSL_INVERTCCN  = T,
+ 0:  NSSL_HAIL_ON    = F,
+ 0:  NSSL_CCN_ON     = T,
+ 0:  NSSL_3MOMENT    = F,
+ 0:  AVG_MAX_LENGTH  =   3600.00000000000     ,
+ 0:  LSM     =           1,
+ 0:  LSOIL   =           4,
+ 0:  LSOIL_LSM       =          -1,
+ 0:  LSNOW_LSM       =           3,
+ 0:  KICE    =           2,
+ 0:  RDLAI   = F,
+ 0:  NMTVR   =          14,
+ 0:  IVEGSRC =           1,
+ 0:  USE_UFO = T,
+ 0:  IOPT_THCND      =           1,
+ 0:  UA_PHYS = F,
+ 0:  USEMONALB       = T,
+ 0:  AOASIS  =   1.00000000000000     ,
+ 0:  FASDAS  =           0,
+ 0:  EXTICEDEN       = F,
+ 0:  NVEGCAT =          20,
+ 0:  NSOILCAT        =          16,
+ 0:  IOPT_DVEG       =           1,
+ 0:  IOPT_CRS        =           1,
+ 0:  IOPT_BTR        =           1,
+ 0:  IOPT_RUN        =           1,
+ 0:  IOPT_SFC        =           1,
+ 0:  IOPT_FRZ        =           1,
+ 0:  IOPT_INF        =           1,
+ 0:  IOPT_RAD        =           1,
+ 0:  IOPT_ALB        =           2,
+ 0:  IOPT_SNF        =           4,
+ 0:  IOPT_TBOT       =           2,
+ 0:  IOPT_STC        =           1,
+ 0:  IOPT_TRS        =           2,
+ 0:  IOPT_DIAG       =           2,
+ 0:  ADD_FIRE_HEAT_FLUX      = F,
+ 0:  MOSAIC_LU       =           0,
+ 0:  MOSAIC_SOIL     =           0,
+ 0:  ISNCOND_OPT     =           1,
+ 0:  ISNCOVR_OPT     =           1,
+ 0:  LCURR_SF        = F,
+ 0:  PERT_CD = F,
+ 0:  NTSFLG  =           0,
+ 0:  SFENTH  =  0.000000000000000E+000,
+ 0:  LKM     =           0,
+ 0:  IOPT_LAKE       =           2,
+ 0:  LAKEDEPTH_THRESHOLD     =   1.00000000000000     ,
+ 0:  LAKEFRAC_THRESHOLD      =  0.000000000000000E+000,
+ 0:  CLM_LAKE_DEPTH_DEFAULT  =   50.0000000000000     ,
+ 0:  CLM_LAKE_USE_LAKEDEPTH  = T,
+ 0:  CLM_LAKE_DEBUG  = F,
+ 0:  CLM_DEBUG_PRINT = F,
+ 0:  USE_LAKE2M      = F,
+ 0:  RAS     = F,
+ 0:  TRANS_TRAC      = T,
+ 0:  OLD_MONIN       = F,
+ 0:  CNVGWD  = T,
+ 0:  MSTRAT  = F,
+ 0:  MOIST_ADJ       = F,
+ 0:  CSCNV   = F,
+ 0:  CAL_PRE = F,
+ 0:  DO_AW   = F,
+ 0:  DO_SHOC = F,
+ 0:  SHOCAFTCNV      = F,
+ 0:  SHOC_CLD        = F,
+ 0:  OZ_PHYS = F,
+ 0:  OZ_PHYS_2015    = T,
+ 0:  DO_MYNNEDMF     = F,
+ 0:  DO_MYNNSFCLAY   = F,
+ 0:  BL_MYNN_CLOUDPDF        =           2,
+ 0:  BL_MYNN_EDMF    =           1,
+ 0:  BL_MYNN_EDMF_MOM        =           1,
+ 0:  BL_MYNN_EDMF_TKE        =           0,
+ 0:  BL_MYNN_MIXLENGTH       =           1,
+ 0:  BL_MYNN_CLOUDMIX        =           1,
+ 0:  BL_MYNN_MIXQT   =           0,
+ 0:  BL_MYNN_MIXSCALARS      =           0,
+ 0:  BL_MYNN_MIXAEROSOLS     =           1,
+ 0:  BL_MYNN_MIXNUMCON       =           0,
+ 0:  BL_MYNN_DIAGS2D =           0,
+ 0:  BL_MYNN_DIAGS3D =           0,
+ 0:  BL_MYNN_EDMF_DD =           0,
+ 0:  BL_MYNN_ESS     =           0,
+ 0:  ICLOUD_BL       =           1,
+ 0:  BL_MYNN_TKEADVECT       = F,
+ 0:  BL_MYNN_CLOSURE =   2.60000000000000     ,
+ 0:  TKE_BUDGET      =           0,
+ 0:  ISFTCFLX        =           0,
+ 0:  IZ0TLND =           0,
+ 0:  SFCLAY_COMPUTE_FLUX     = F,
+ 0:  SFCLAY_COMPUTE_DIAG     = F,
+ 0:  GWD_OPT =           2,
+ 0:  DO_UGWP_V0      = F,
+ 0:  DO_UGWP_V0_OROG_ONLY    = F,
+ 0:  DO_UGWP_V0_NST_ONLY     = F,
+ 0:  DO_GSL_DRAG_LS_BL       = T,
+ 0:  DO_GSL_DRAG_SS  = F,
+ 0:  DO_GSL_DRAG_TOFD        = T,
+ 0:  DO_GWD_OPT_PSL  = F,
+ 0:  DO_NGW_EC       = F,
+ 0:  DO_UGWP_V1      = T,
+ 0:  DO_UGWP_V1_OROG_ONLY    = F,
+ 0:  DO_UGWP_V1_W_GSLDRAG    = F,
+ 0:  UGWP_SEQ_UPDATE = F,
+ 0:  VAR_RIC =   1.00000000000000     ,
+ 0:  COEF_RIC_L      =  0.160000000000000     ,
+ 0:  COEF_RIC_S      =  0.250000000000000     ,
+ 0:  HURR_PBL        = F,
+ 0:  DO_MYJSFC       = F,
+ 0:  DO_MYJPBL       = F,
+ 0:  HWRF_SAMFDEEP   = F,
+ 0:  HWRF_SAMFSHAL   = F,
+ 0:  PROGSIGMA       = F,
+ 0:  PROGOMEGA       = F,
+ 0:  BETASCU =   8.00000000000000     ,
+ 0:  BETAMCU =   1.00000000000000     ,
+ 0:  BETADCU =   2.00000000000000     ,
+ 0:  LBB1    =   4.00000000000000     ,
+ 0:  LBB2    =  0.800000000000000     ,
+ 0:  LBB3    =   1.00000000000000     ,
+ 0:  DT_DECAY        =   3600.00000000000     ,
+ 0:  H2O_PHYS        = T,
+ 0:  PDFCLD  = F,
+ 0:  SHCNVCW = F,
+ 0:  REDRAG  = T,
+ 0:  HYBEDMF = F,
+ 0:  SATMEDMF        = T,
+ 0:  TTE_EDMF        = F,
+ 0:  SIGMAB_COLDSTART        = F,
+ 0:  SHINHONG        = F,
+ 0:  DO_YSU  = F,
+ 0:  DSPHEAT = T,
+ 0:  LHEATSTRG       = F,
+ 0:  LSEASPRAY       = T,
+ 0:  CNVCLD  = T,
+ 0:  XR_CNVCLD       = T,
+ 0:  RANDOM_CLDS     = F,
+ 0:  SHAL_CNV        = T,
+ 0:  IMFSHALCNV      =           2,
+ 0:  IMFDEEPCNV      =           2,
+ 0:  ISATMEDMF       =           1,
+ 0:  CONV_CF_OPT     =           0,
+ 0:  DO_DEEP = T,
+ 0:  JCAP    =           1,
+ 0:  CSCALE  =   1.00000000000000     ,
+ 0:  CS_PARM =   8.00000000000000     ,   4.00000000000000     ,   1000.00000000000     ,   3500.00000000000     ,
+ 0:     20.0000000000000     ,   1.00000000000000     ,  -999.000000000000     ,   1.00000000000000     ,  0.600000000000000     ,
+ 0:    0.000000000000000E+000,
+ 0:  FLGMIN  =  0.180000000000000     ,  0.220000000000000     ,
+ 0:  CGWF    =  0.500000000000000     ,  5.000000000000000E-002,
+ 0:  CCWF    = 2*1.00000000000000        ,
+ 0:  CDMBGWD =  0.140000000000000     ,   1.80000000000000     , 2*1.00000000000000        ,
+ 0:  ALPHA_FD        =   12.0000000000000     ,
+ 0:  PSL_GWD_DX_FACTOR       =   6.00000000000000     ,
+ 0:  SUP     =   1.00000000000000     ,
+ 0:  CTEI_RM = 2*10.0000000000000        ,
+ 0:  CRTRH   = 3*0.900000000000000       ,
+ 0:  DLQF    = 2*0.150000000000000       ,
+ 0:  RBCR    =  0.250000000000000     ,
+ 0:  SHOC_PARM       =   7000.00000000000     ,   1.00000000000000     ,   4.28571430000000     ,  0.700000000000000     ,
+ 0:    -999.000000000000     ,
+ 0:  PSAURAS = 2*1.000000000000000E-003  ,
+ 0:  PRAURAS = 2*2.000000000000000E-003  ,
+ 0:  WMINRAS = 2*1.000000000000000E-006  ,
+ 0:  DO_SPPT = F,
+ 0:  DO_SHUM = F,
+ 0:  DO_SKEB = F,
+ 0:  DO_SPP  = F,
+ 0:  N_VAR_SPP       =           0,
+ 0:  LNDP_TYPE       =           0,
+ 0:  N_VAR_LNDP      =           0,
+ 0:  LNDP_EACH_STEP  = F,
+ 0:  PERT_MP = F,
+ 0:  PERT_CLDS       = F,
+ 0:  PERT_RADTEND    = T,
+ 0:  SA3DTKE = F,
+ 0:  MLM     = F,
+ 0:  PRSLRD0 =  0.000000000000000E+000,
+ 0:  RAL_TS  =  0.000000000000000E+000,
+ 0:  LDIAG_UGWP      = F,
+ 0:  DO_UGWP = F,
+ 0:  DO_TOFD = T,
+ 0:  SPEC_ADV        = T,
+ 0:  RHGRD   =   1.00000000000000     ,
+ 0:  ICLOUD  =           0,
+ 0:  CLAM_DEEP       =  0.100000000000000     ,
+ 0:  C0S_DEEP        =  2.000000000000000E-003,
+ 0:  C1_DEEP =  2.000000000000000E-003,
+ 0:  BETAL_DEEP      =  5.000000000000000E-002,
+ 0:  BETAS_DEEP      =  5.000000000000000E-002,
+ 0:  EVEF    =  9.000000000000000E-002,
+ 0:  EVFACT_DEEP     =  0.300000000000000     ,
+ 0:  EVFACTL_DEEP    =  0.300000000000000     ,
+ 0:  PGCON_DEEP      =  0.550000000000000     ,
+ 0:  ASOLFAC_DEEP    =  0.958000000000000     ,
+ 0:  CAT_ADJ_DEEP    =   1.00000000000000     ,
+ 0:  CLAM_SHAL       =  0.300000000000000     ,
+ 0:  C0S_SHAL        =  2.000000000000000E-003,
+ 0:  C1_SHAL =  5.000000000000000E-004,
+ 0:  PGCON_SHAL      =  0.550000000000000     ,
+ 0:  ASOLFAC_SHAL    =  0.958000000000000     ,
+ 0:  CAT_ADJ_SHAL    =   1.00000000000000     ,
+ 0:  NST_ANL = T,
+ 0:  LSEA    =           0,
+ 0:  NSTF_NAME       =           2, 4*0,
+ 0:  FRAC_GRID       = F,
+ 0:  MIN_LAKEICE     =  0.150000000000000     ,
+ 0:  MIN_SEAICE      =  9.999999999999999E-012,
+ 0:  MIN_LAKE_HEIGHT =   250.000000000000     ,
+ 0:  IGNORE_LAKE     = T,
+ 0:  FRAC_ICE        = T,
+ 0:  SFC_Z0_TYPE     =           0,
+ 0:  USE_OCEANUV     = F,
+ 0:  THSFC_LOC       = T,
+ 0:  DIAG_FLUX       = F,
+ 0:  DIAG_LOG        = F,
+ 0:  XKZM_M  =   1.00000000000000     ,
+ 0:  XKZM_H  =   1.00000000000000     ,
+ 0:  XKZM_S  =   1.00000000000000     ,
+ 0:  XKZMINV =  0.300000000000000     ,
+ 0:  MONINQ_FAC      =   1.00000000000000     ,
+ 0:  DSPFAC  =   1.00000000000000     ,
+ 0:  BL_UPFR =  0.130000000000000     ,
+ 0:  BL_DNFR =  0.100000000000000     ,
+ 0:  RLMX    =   300.000000000000     ,
+ 0:  ELMX    =   300.000000000000     ,
+ 0:  SFC_RLM =           0,
+ 0:  TC_PBL  =           0,
+ 0:  USE_LPT =           0,
+ 0:  H0FACU  =  0.250000000000000     ,
+ 0:  H0FACS  =   1.00000000000000     ,
+ 0:  NCA     =           1,
+ 0:  NCELLS  =           5,
+ 0:  NLIVES  =          12,
+ 0:  NCA_G   =           1,
+ 0:  NCELLS_G        =           1,
+ 0:  NLIVES_G        =         100,
+ 0:  NFRACSEED       =  0.500000000000000     ,
+ 0:  NSEED   =           1,
+ 0:  NSEED_G =         100,
+ 0:  NTHRESH =   18.0000000000000     ,
+ 0:  DO_CA   = F,
+ 0:  CA_ADVECT       = F,
+ 0:  CA_SGS  = F,
+ 0:  CA_GLOBAL       = F,
+ 0:  ISEED_CA        =           1,
+ 0:  CA_SMOOTH       = F,
+ 0:  NSPINUP =           1,
+ 0:  CA_AMPLITUDE    =  0.350000000000000     ,
+ 0:  NSMOOTH =         100,
+ 0:  CA_CLOSURE      = F,
+ 0:  CA_ENTR = F,
+ 0:  CA_TRIGGER      = F,
+ 0:  INCREMENT_FILE_ON_NATIVE_GRID   = F,
+ 0:  IAU_DELTHRS     =  0.000000000000000E+000,
+ 0:  IAUFHRS = 7*-1.00000000000000       ,
+ 0:  IAU_INC_FILES   =                                                                                                                   
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                    ,
+ 0:  IAU_FILTER_INCREMENTS   = F,
+ 0:  IAU_DRYMASSFIXER        = F,
+ 0:  IAU_REGIONAL    = F,
+ 0:  IAU_INC_SCALE   =   1.00000000000000     ,
+ 0:  DEBUG   = F,
+ 0:  PRE_RAD = F,
+ 0:  PRINT_DIFF_PGR  = F,
+ 0:  MAX_LON =        5000,
+ 0:  MAX_LAT =        2000,
+ 0:  MIN_LON =         192,
+ 0:  MIN_LAT =          94,
+ 0:  RHCMAX  =  0.999999900000000     ,
+ 0:  HUGE    =  9.969209968386869E+036,
+ 0:  PHYS_VERSION    = v2021 UFS PHYSICS                                               ,
+ 0:  FSCAV_AERO      = *:0.3                                   so2:0.0                                 msa:0.0                           
+ 0:        dms:0.0                                 nh3:0.4                                 nh4:0.6                                 bc1:0.
+ 0:  6                                 bc2:0.6                                 oc1:0.4                                 oc2:0.4           
+ 0:                        dust1:0.6                               dust2:0.6                               dust3:0.6                     
+ 0:            dust4:0.6                               dust5:0.6                               seas1:0.5                               se
+ 0:  as2:0.5                               seas3:0.5                               seas4:0.5                               seas5:0.5     
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                                                                      
+ 0:                                                                                ,
+ 0:  DUST_DRYLIMIT_FACTOR    =   1.00000000000000     ,
+ 0:  DUST_MOIST_CORRECTION   =   1.00000000000000     ,
+ 0:  DUST_MOIST_OPT  =           1,
+ 0:  DUST_ALPHA      =  0.000000000000000E+000,
+ 0:  DUST_GAMMA      =  0.000000000000000E+000,
+ 0:  WETDEP_LS_ALPHA =  0.500000000000000     ,
+ 0:  SEAS_OPT        =           2,
+ 0:  DUST_OPT        =           1,
+ 0:  DRYDEP_OPT      =           1,
+ 0:  COARSEPM_SETTLING       =           1,
+ 0:  PLUME_WIND_EFF  =           1,
+ 0:  EBB_DCYCLE      =           1,
+ 0:  EXTENDED_SD_DIAGS       = F,
+ 0:  WETDEP_LS_OPT   =           1,
+ 0:  HWP_METHOD      =           2,
+ 0:  AERO_IND_FDB    = F,
+ 0:  AERO_DIR_FDB    = F,
+ 0:  RRFS_SMOKE_DEBUG        = F,
+ 0:  DO_PLUMERISE    = F,
+ 0:  PLUMERISEFIRE_FRQ       =          60,
+ 0:  ADDSMOKE_FLAG   =           1,
+ 0:  ENH_MIX = F,
+ 0:  MIX_CHEM        = F,
+ 0:  SMOKE_DIR_FDB_COEF      =  0.330000000000000     ,  0.670000000000000     ,  2.000000000000000E-002,  0.130000000000000     ,
+ 0:    0.850000000000000     ,  5.000000000000000E-002,  0.950000000000000     ,
+ 0:  DO_SMOKE_TRANSPORT      = T,
+ 0:  SMOKE_CONV_WET_COEF     = 3*0.500000000000000       ,
+ 0:  N_DBG_LINES     =           3,
+ 0:  ADD_FIRE_MOIST_FLUX     = F,
+ 0:  SC_FACTOR       =   1.00000000000000     ,
+ 0:  ICHOICE =           0,
+ 0:  ICHOICEM        =          13,
+ 0:  ICHOICE_S       =           3,
+ 0:  GF_COLDSTART    = F,
+ 0:  FH_DFI_RADAR    = 5*-20000000000.0000       ,
+ 0:  RADAR_TTEN_LIMITS       = 2*1000000000000.00        ,
+ 0:  DO_CAP_SUPPRESS = T,
+ 0:  DO_CANOPY       = F,
+ 0:  LIGHTNING_THREAT        = F
+ 0:  /
+ 0: forrtl: severe (32): invalid logical unit number, unit -132, file unknown
+ 0: Image              PC                Routine            Line        Source             
+ 0: fv3.exe            0000000001E923DC  cires_ugwpv1_init         215  cires_ugwpv1_module.F90
+ 0: fv3.exe            0000000001E34A81  ugwpv1_gsldrag_in         234  ugwpv1_gsldrag.F90
+ 0: fv3.exe            0000000001D01A2F  physics_init               97  ccpp_MPAS_GFSv17_physics_cap.F90
+ 0: fv3.exe            0000000001CCAA03  suite_physics_ini         145  ccpp_MPAS_GFSv17_cap.F90
+ 0: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+ 0: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+ 0: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+ 0: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+ 0: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 0: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 0: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 0: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 0: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+ 0: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+ 0: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 0: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 0: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 0: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 0: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+ 0: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 0: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 0: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 0: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 0: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+ 0: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+ 0: libc.so.6          000014F20301A5D0  Unknown               Unknown  Unknown
+ 0: libc.so.6          000014F20301A680  __libc_start_main     Unknown  Unknown
+ 0: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+srun: error: u01c02: task 0: Exited with exit code 32
+srun: Terminating StepId=29737423.0
+ 0: [2026-12-21T18:04:52.847] error: *** STEP 29737423.0 ON u01c02 CANCELLED AT 2026-12-21T18:04:52 DUE TO TASK FAILURE ***
+ 3: forrtl: error (78): process killed (SIGTERM)
+ 3: Image              PC                Routine            Line        Source             
+ 3: libc.so.6          000015553EF9DBF0  Unknown               Unknown  Unknown
+ 3: fv3.exe            000000000218603A  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000001F7401A  initialize_arrays         790  module_mp_tempo_params.F90
+ 3: fv3.exe            0000000001F1FF38  tempo_init                157  module_mp_tempo_driver.F90
+ 3: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+ 3: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+ 3: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+ 3: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+ 3: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+ 3: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+ 3: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+ 3: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 3: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 3: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 3: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 3: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+ 3: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+ 3: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 3: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 3: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 3: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 3: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+ 3: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 3: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 3: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 3: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 3: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+ 3: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+ 3: libc.so.6          000015553EF885D0  Unknown               Unknown  Unknown
+ 3: libc.so.6          000015553EF88680  __libc_start_main     Unknown  Unknown
+ 3: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+ 4: forrtl: error (78): process killed (SIGTERM)
+ 4: Image              PC                Routine            Line        Source             
+ 4: libc.so.6          000014B737A6EBF0  Unknown               Unknown  Unknown
+ 4: fv3.exe            000000000218603A  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000001F7401A  initialize_arrays         790  module_mp_tempo_params.F90
+ 4: fv3.exe            0000000001F1FF38  tempo_init                157  module_mp_tempo_driver.F90
+ 4: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+ 4: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+ 4: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+ 4: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+ 4: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+ 4: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+ 4: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+ 4: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 4: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 4: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 4: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 4: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+ 4: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+ 4: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 4: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 4: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 4: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 4: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+ 4: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 4: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 4: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 4: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 4: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+ 4: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+ 4: libc.so.6          000014B737A595D0  Unknown               Unknown  Unknown
+ 4: libc.so.6          000014B737A59680  __libc_start_main     Unknown  Unknown
+ 4: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+ 5: forrtl: error (78): process killed (SIGTERM)
+ 5: Image              PC                Routine            Line        Source             
+ 5: libc.so.6          0000152CA6D7DBF0  Unknown               Unknown  Unknown
+ 5: fv3.exe            000000000218603A  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000001F7401A  initialize_arrays         790  module_mp_tempo_params.F90
+ 5: fv3.exe            0000000001F1FF38  tempo_init                157  module_mp_tempo_driver.F90
+ 5: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+ 5: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+ 5: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+ 5: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+ 5: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+ 5: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+ 5: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+ 5: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 5: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 5: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 5: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 5: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+ 5: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+ 5: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 5: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 5: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 5: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 5: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+ 5: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 5: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 5: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 5: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 5: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+ 5: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+ 5: libc.so.6          0000152CA6D685D0  Unknown               Unknown  Unknown
+ 5: libc.so.6          0000152CA6D68680  __libc_start_main     Unknown  Unknown
+ 5: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+ 6: forrtl: error (78): process killed (SIGTERM)
+ 6: Image              PC                Routine            Line        Source             
+ 6: libc.so.6          000014DB0D740BF0  Unknown               Unknown  Unknown
+ 6: fv3.exe            000000000218603A  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000001F74125  initialize_arrays         791  module_mp_tempo_params.F90
+ 6: fv3.exe            0000000001F1FF38  tempo_init                157  module_mp_tempo_driver.F90
+ 6: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+ 6: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+ 6: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+ 6: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+ 6: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+ 6: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+ 6: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+ 6: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 6: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 6: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 6: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 6: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+ 6: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+ 6: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 6: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 6: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 6: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 6: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+ 6: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 6: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 6: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 6: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 6: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+ 6: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+ 6: libc.so.6          000014DB0D72B5D0  Unknown               Unknown  Unknown
+ 6: libc.so.6          000014DB0D72B680  __libc_start_main     Unknown  Unknown
+ 6: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+ 7: forrtl: error (78): process killed (SIGTERM)
+ 7: Image              PC                Routine            Line        Source             
+ 7: libc.so.6          000015271DAC4BF0  Unknown               Unknown  Unknown
+ 7: fv3.exe            000000000218603A  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000001F74125  initialize_arrays         791  module_mp_tempo_params.F90
+ 7: fv3.exe            0000000001F1FF38  tempo_init                157  module_mp_tempo_driver.F90
+ 7: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+ 7: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+ 7: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+ 7: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+ 7: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+ 7: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+ 7: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+ 7: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 7: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 7: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 7: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 7: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+ 7: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+ 7: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 7: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 7: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 7: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 7: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+ 7: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 7: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 7: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 7: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 7: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+ 7: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+ 7: libc.so.6          000015271DAAF5D0  Unknown               Unknown  Unknown
+ 7: libc.so.6          000015271DAAF680  __libc_start_main     Unknown  Unknown
+ 7: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+ 2: forrtl: error (78): process killed (SIGTERM)
+ 2: Image              PC                Routine            Line        Source             
+ 2: libc.so.6          0000152DFA8E1BF0  Unknown               Unknown  Unknown
+ 2: fv3.exe            000000000218603A  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000001F73F0F  initialize_arrays         789  module_mp_tempo_params.F90
+ 2: fv3.exe            0000000001F1FF38  tempo_init                157  module_mp_tempo_driver.F90
+ 2: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+ 2: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+ 2: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+ 2: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+ 2: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+ 2: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+ 2: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+ 2: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 2: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 2: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 2: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 2: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+ 2: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+ 2: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 2: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 2: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 2: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 2: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+ 2: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 2: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 2: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 2: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 2: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+ 2: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+ 2: libc.so.6          0000152DFA8CC5D0  Unknown               Unknown  Unknown
+ 2: libc.so.6          0000152DFA8CC680  __libc_start_main     Unknown  Unknown
+ 2: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+ 8: forrtl: error (78): process killed (SIGTERM)
+ 8: Image              PC                Routine            Line        Source             
+ 8: libc.so.6          000014F51BDF0BF0  Unknown               Unknown  Unknown
+ 8: fv3.exe            000000000218603A  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000001F74125  initialize_arrays         791  module_mp_tempo_params.F90
+ 8: fv3.exe            0000000001F1FF38  tempo_init                157  module_mp_tempo_driver.F90
+ 8: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+ 8: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+ 8: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+ 8: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+ 8: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+ 8: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+ 8: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+ 8: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 8: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 8: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 8: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 8: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+ 8: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+ 8: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 8: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 8: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 8: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 8: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+ 8: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 8: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 8: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 8: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 8: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+ 8: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+ 8: libc.so.6          000014F51BDDB5D0  Unknown               Unknown  Unknown
+ 8: libc.so.6          000014F51BDDB680  __libc_start_main     Unknown  Unknown
+ 8: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+ 9: forrtl: error (78): process killed (SIGTERM)
+ 9: Image              PC                Routine            Line        Source             
+ 9: libc.so.6          000014BBF545DBF0  Unknown               Unknown  Unknown
+ 9: fv3.exe            000000000218603A  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000001F74125  initialize_arrays         791  module_mp_tempo_params.F90
+ 9: fv3.exe            0000000001F1FF38  tempo_init                157  module_mp_tempo_driver.F90
+ 9: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+ 9: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+ 9: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+ 9: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+ 9: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+ 9: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+ 9: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+ 9: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 9: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 9: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 9: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 9: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+ 9: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+ 9: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 9: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 9: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 9: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 9: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+ 9: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 9: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 9: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 9: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 9: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+ 9: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+ 9: libc.so.6          000014BBF54485D0  Unknown               Unknown  Unknown
+ 9: libc.so.6          000014BBF5448680  __libc_start_main     Unknown  Unknown
+ 9: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+10: forrtl: error (78): process killed (SIGTERM)
+10: Image              PC                Routine            Line        Source             
+10: libc.so.6          000015256AE3BBF0  Unknown               Unknown  Unknown
+10: fv3.exe            000000000218603A  Unknown               Unknown  Unknown
+10: fv3.exe            0000000001F74125  initialize_arrays         791  module_mp_tempo_params.F90
+10: fv3.exe            0000000001F1FF38  tempo_init                157  module_mp_tempo_driver.F90
+10: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+10: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+10: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+10: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+10: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+10: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+10: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+10: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+10: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+10: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+10: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+10: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+10: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+10: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+10: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+10: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+10: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+10: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+10: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+10: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+10: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+10: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+10: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+10: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+10: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+10: libc.so.6          000015256AE265D0  Unknown               Unknown  Unknown
+10: libc.so.6          000015256AE26680  __libc_start_main     Unknown  Unknown
+10: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+11: forrtl: error (78): process killed (SIGTERM)
+11: Image              PC                Routine            Line        Source             
+11: libc.so.6          000014EDD7251BF0  Unknown               Unknown  Unknown
+11: fv3.exe            000000000218603A  Unknown               Unknown  Unknown
+11: fv3.exe            0000000001F74125  initialize_arrays         791  module_mp_tempo_params.F90
+11: fv3.exe            0000000001F1FF38  tempo_init                157  module_mp_tempo_driver.F90
+11: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+11: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+11: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+11: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+11: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+11: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+11: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+11: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+11: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+11: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+11: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+11: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+11: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+11: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+11: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+11: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+11: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+11: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+11: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+11: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+11: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+11: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+11: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+11: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+11: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+11: libc.so.6          000014EDD723C5D0  Unknown               Unknown  Unknown
+11: libc.so.6          000014EDD723C680  __libc_start_main     Unknown  Unknown
+11: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+ 1: forrtl: error (78): process killed (SIGTERM)
+ 1: Image              PC                Routine            Line        Source             
+ 1: libc.so.6          000014DB6A15BBF0  Unknown               Unknown  Unknown
+ 1: libc.so.6          000014DB6A21AF7C  read                  Unknown  Unknown
+ 1: libpnetcdf.so.4.0  000014DB7D096A0F  for__read_input       Unknown  Unknown
+ 1: libpnetcdf.so.4.0  000014DB7D095E3F  for__get_s            Unknown  Unknown
+ 1: fv3.exe            000000000212505C  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000002124393  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000001F2B950  read_table_qr_acr         603  module_mp_tempo_driver.F90
+ 1: fv3.exe            0000000001F1FE60  tempo_init                150  module_mp_tempo_driver.F90
+ 1: fv3.exe            0000000001E46A30  mp_tempo_init             130  mp_tempo.F90
+ 1: fv3.exe            0000000001D1E82D  microphysics_init          97  ccpp_MPAS_GFSv17_microphysics_cap.F90
+ 1: fv3.exe            0000000001CCAA7B  suite_physics_ini         154  ccpp_MPAS_GFSv17_cap.F90
+ 1: fv3.exe            0000000001C2D34D  ccpp_physics_init         166  ufs_ccpp_cap.F90
+ 1: fv3.exe            0000000001C2A8D5  ccpp_step                  96  CCPP_driver.F90
+ 1: fv3.exe            0000000001394177  atmos_model_init          341  atmos_model.F90
+ 1: fv3.exe            000000000135A77B  fcst_initialize           253  module_fcst_grid_comp.F90
+ 1: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 1: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000AF9B39  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 1: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 1: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 1: fv3.exe            000000000134DDC1  initializeadverti         678  ufsatm_cap.F90
+ 1: fv3.exe            0000000000A9BC77  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000A9C318  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000437D8C  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000001B3F07B  Unknown               Unknown  Unknown
+ 1: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 1: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 1: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 1: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 1: fv3.exe            00000000009945F4  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000983A7A  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000979ED4  Unknown               Unknown  Unknown
+ 1: fv3.exe            00000000009F2E2D  Unknown               Unknown  Unknown
+ 1: fv3.exe            00000000009F27C7  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000AE8744  Unknown               Unknown  Unknown
+ 1: fv3.exe            00000000009F358A  Unknown               Unknown  Unknown
+ 1: fv3.exe            000000000053A198  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000748262  Unknown               Unknown  Unknown
+ 1: fv3.exe            0000000000432542  ufs                       392  UFS.F90
+ 1: fv3.exe            000000000043140D  Unknown               Unknown  Unknown
+ 1: libc.so.6          000014DB6A1465D0  Unknown               Unknown  Unknown
+ 1: libc.so.6          000014DB6A146680  __libc_start_main     Unknown  Unknown
+ 1: fv3.exe            0000000000431325  Unknown               Unknown  Unknown
+srun: error: u01c02: tasks 1-5,7-11: Exited with exit code 1
+srun: error: u01c02: task 6: Exited with exit code 1
